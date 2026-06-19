@@ -18,6 +18,6 @@ Bu projede, yerel ortamda (WordPress/WooCommerce tabanlı) geliştirilen bir e-t
 3. **Kesintisiz Erişim:** Tüm ziyaretçi trafiği tek bir sunucu IP'si yerine, trafiği birden fazla erişilebilirlik alanına dağıtan Application Load Balancer üzerinden karşılanmaktadır.
 
 ## Bağlantılar
-* **Canlı Sistem (Load Balancer DNS):** http://ec2-3-133-100-67.us-east-2.compute.amazonaws.com/
+
 * **Proje Sunum Videosu:** https://drive.google.com/drive/u/0/folders/1WNYOpuxZn-Ga60_xAiZYIOVon6rZ9hwY
 
